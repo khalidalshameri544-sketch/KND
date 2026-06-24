@@ -1,1 +1,458 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
 
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>خالد الميرابي | KND-SOFT - معرض الأعمال البرمجية (Khaled Al-Mirabi | KND-SOFT)</title>
+    <link rel="icon" type="image/png" href="assets/app_icon.png">
+
+    <!-- تحسينات محركات البحث SEO -->
+    <meta name="description"
+        content="معرض أعمال خالد الميرابي - مطور برمجيات وأنظمة محاسبية مخصصة وتطبيقات هواتف ذكية وبرمجة نظم بلغات C# و Java و C++.">
+    <meta name="keywords"
+        content="مبرمج, أنظمة محاسبية, تطبيقات هواتف, C#, Java, C++, تطوير مواقع, معرض أعمال برمجية, تصميم موقع">
+    <meta name="author" content="خالد الميرابي">
+
+    <!-- أيقونات FontAwesome للمظهر الفاخر -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+
+    <!-- ملف التنسيق المخصص -->
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body lang="ar" dir="rtl" data-theme="dark">
+
+    <!-- شريط التنقل العلوي Navbar -->
+    <nav class="navbar" id="navbar">
+        <div class="container">
+            <a href="#home" class="logo" style="display: flex; align-items: center; gap: 0.6rem;">
+                <img src="assets/1.png" alt="Logo"
+                    style="height: 38px; width: auto; border-radius: 6px; border: 1px solid var(--border-color);">
+                <span data-i18n="nav-brand">كي إن دي سوفت</span>
+            </a>
+
+            <ul class="nav-menu" id="nav-menu">
+                <li><a href="#home" class="nav-link active" data-i18n="nav-home">الرئيسية</a></li>
+                <li><a href="#about" class="nav-link" data-i18n="nav-about">من أنا</a></li>
+                <li><a href="#services" class="nav-link" data-i18n="nav-services">خدماتنا</a></li>
+                <li><a href="#skills" class="nav-link" data-i18n="nav-skills">المهارات</a></li>
+                <li><a href="#projects" class="nav-link" data-i18n="nav-projects">المشاريع</a></li>
+                <li><a href="#contact" class="nav-link" data-i18n="nav-contact">اتصل بي</a></li>
+            </ul>
+
+            <div class="nav-actions">
+                <!-- زر تبديل اللغة -->
+                <button class="btn-secondary" id="lang-toggle"
+                    style="padding: 0.4rem 1rem; font-size: 0.85rem;">EN</button>
+
+                <!-- زر تبديل السمة (داكن/مضيء) -->
+                <button class="action-btn" id="theme-toggle" aria-label="Toggle Theme">
+                    <i class="fas fa-sun"></i>
+                </button>
+
+                <!-- زر قائمة الجوال -->
+                <div class="nav-toggle" id="nav-toggle">
+                    <i class="fas fa-bars"></i>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <!-- قسم الترحيب Hero Section -->
+    <header id="home" class="hero">
+        <div class="container">
+            <div class="hero-content">
+                <p class="hero-subtitle" data-i18n="hero-greet">مرحباً بك في عالمي البرمجي</p>
+                <h1 class="hero-title">
+                    <span data-i18n="hero-title-prefix">أنا </span>
+                    <span data-i18n="hero-title-name">خالد الميرابي</span>
+                </h1>
+
+                <!-- تأثير الكتابة التلقائية -->
+                <div class="typing-container">
+                    <span id="typewriter" class="hero-typing"></span>
+                </div>
+
+                <p class="hero-description" data-i18n="hero-desc">
+                    مطور برمجيات شغوف، متخصص في بناء الأنظمة المحاسبية المتكاملة، تطبيقات الهواتف الذكية باستخدام فلاتر
+                    (Flutter)، وبرمجة الأنظمة والتطبيقات المكتبية بلغات C# و Java و C++.
+                </p>
+
+                <div class="hero-btns">
+                    <a href="#projects" class="btn-primary" data-i18n="hero-btn-portfolio">عرض أعمالي</a>
+                    <a href="#contact" class="btn-secondary" data-i18n="hero-btn-contact">تواصل معي</a>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <!-- قسم نبذة عني وسجل المسيرة About & Timeline -->
+    <section id="about" class="section">
+        <div class="container">
+            <h2 class="section-title" data-i18n="about-title">من أنا</h2>
+
+            <div class="about-grid">
+                <!-- الوصف الشخصي والتفاصيل -->
+                <div class="about-text">
+                    <p data-i18n="about-p1">أنا مهندس برمجيات ومطور حلول رقمية أملك خبرة واسعة في تحليل وتصميم الأنظمة
+                        البرمجية المختلفة. أركز دائماً على تقديم أكواد برمجية نظيفة وأداء فائق مع تجارب مستخدم فريدة
+                        وسلسة.</p>
+                    <p data-i18n="about-p2">متخصص في تلبية احتياجات الشركات والجهات المختلفة عبر تصميم وتطوير أنظمة
+                        محاسبية عامة ومخصصة بالكامل لتتوافق مع طبيعة العمل الداخلي والمحاسبي، مما يضمن أتمتة كاملة
+                        للعمليات وتسهيل اتخاذ القرارات المالية.</p>
+
+                    <div class="about-details">
+                        <div class="detail-item">
+                            <h4 data-i18n="about-info-age-label">العمر:</h4>
+                            <p data-i18n="about-info-age-val">27 عاماً</p>
+                        </div>
+                        <div class="detail-item">
+                            <h4 data-i18n="about-info-loc-label">الموقع:</h4>
+                            <p data-i18n="about-info-loc-val">السعودية / عن بعد</p>
+                        </div>
+                        <div class="detail-item">
+                            <h4 data-i18n="about-info-job-label">العمل الحر:</h4>
+                            <p data-i18n="about-info-job-val">متاح للمشاريع</p>
+                        </div>
+                        <div class="detail-item">
+                            <h4 data-i18n="about-info-exp-label">الخبرة:</h4>
+                            <p data-i18n="about-info-exp-val">+4 سنوات</p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- السجل الزمني التفاعلي -->
+                <div class="timeline">
+                    <!-- بند 1 -->
+                    <div class="timeline-item">
+                        <span class="timeline-date">2024 - الحاضر</span>
+                        <h3 class="timeline-title" data-i18n="timeline-title-1">مطور أنظمة محاسبية حر</h3>
+                        <h4 class="timeline-subtitle" data-i18n="timeline-sub-1">مشاريع مخصصة</h4>
+                        <p class="timeline-desc" data-i18n="timeline-desc-1">تصميم وتطوير أنظمة محاسبية مخصصة للمحلات
+                            التجارية والشركات الصغيرة والمتوسطة باستخدام C# وقواعد بيانات SQL Server، مع مراعاة تفاصيل
+                            الدورة المستندية وجرد المستودعات.</p>
+                    </div>
+                    <!-- بند 2 -->
+                    <div class="timeline-item">
+                        <span class="timeline-date">2022 - 2024</span>
+                        <h3 class="timeline-title" data-i18n="timeline-title-2">مطور تطبيقات فلاتر (Flutter)</h3>
+                        <h4 class="timeline-subtitle" data-i18n="timeline-sub-2">مستقل</h4>
+                        <p class="timeline-desc" data-i18n="timeline-desc-2">تطوير تطبيقات هواتف ذكية (iOS & Android)
+                            باستخدام Flutter و Firebase مع ربطها بالواجهات البرمجية وتوفير لوحات تحكم متقدمة.</p>
+                    </div>
+                    <!-- بند 3 -->
+                    <div class="timeline-item">
+                        <span class="timeline-date">2020 - 2022</span>
+                        <h3 class="timeline-title" data-i18n="timeline-title-3">برمجة النظم والتطبيقات المكتبية</h3>
+                        <h4 class="timeline-subtitle" data-i18n="timeline-sub-3">مشاريع تقنية</h4>
+                        <p class="timeline-desc" data-i18n="timeline-desc-3">تطوير خوارزميات معالجة بيانات وهياكل بيانات
+                            معقدة باستخدام C++ وتطبيقات مكتبية متكاملة بلغة Java لعدد من العملاء.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- قسم الخدمات Services Section -->
+    <section id="services" class="section">
+        <div class="container">
+            <h2 class="section-title" data-i18n="services-title">ما يمكننا القيام به / خدماتنا</h2>
+            <p class="section-subtitle-text" data-i18n="services-subtitle"
+                style="text-align: center; color: var(--text-secondary); max-width: 700px; margin: -2.5rem auto 3.5rem auto; line-height: 1.6; font-size: 1.05rem;">
+            </p>
+
+            <div class="services-grid">
+                <!-- بطاقة 1: أنظمة ERP -->
+                <div class="service-card silver-card">
+                    <div class="service-icon">
+                        <i class="fas fa-building"></i>
+                    </div>
+                    <h3 class="service-card-title" data-i18n="service-erp-title">أنظمة ERP والأنظمة الإدارية</h3>
+                    <p class="service-card-desc" data-i18n="service-erp-desc">تخطيط وبناء أنظمة ERP وحلول مؤسسية متكاملة
+                        لربط الحسابات، المستودعات، المبيعات والمشتريات، والموارد البشرية في مكان واحد.</p>
+                </div>
+
+                <!-- بطاقة 2: التجارة الإلكترونية -->
+                <div class="service-card silver-card">
+                    <div class="service-icon">
+                        <i class="fas fa-shopping-cart"></i>
+                    </div>
+                    <h3 class="service-card-title" data-i18n="service-ecommerce-title">منصات التجارة الإلكترونية</h3>
+                    <p class="service-card-desc" data-i18n="service-ecommerce-desc">تطوير أسواق ومتاجر إلكترونية متطورة
+                        تدعم حجز وطلب المنتجات، الدفع الإلكتروني، وتفاعل التجار والزبائن بسلاسة مطلقة.</p>
+                </div>
+
+                <!-- بطاقة 3: تطبيقات محاسبية وخدمية -->
+                <div class="service-card silver-card">
+                    <div class="service-icon">
+                        <i class="fas fa-calculator"></i>
+                    </div>
+                    <h3 class="service-card-title" data-i18n="service-accounting-title">تطبيقات محاسبية وخدمية مخصصة
+                    </h3>
+                    <p class="service-card-desc" data-i18n="service-accounting-desc">تطوير تطبيقات هواتف (Android & iOS)
+                        وبرمجيات كاشير (POS) تفاعلية لتسهيل الفواتير، التحصيلات، والتقارير المالية اليومية والسنوية.</p>
+                </div>
+
+                <!-- بطاقة 4: حلول مخصصة حسب الطلب -->
+                <div class="service-card silver-card">
+                    <div class="service-icon">
+                        <i class="fas fa-drafting-compass"></i>
+                    </div>
+                    <h3 class="service-card-title" data-i18n="service-custom-title">حلول برمجية حسب الطلب</h3>
+                    <p class="service-card-desc" data-i18n="service-custom-desc">نصمم ونبرمج أي نظام مخصص بالكامل بناءً
+                        على احتياجك ودورتك المستندية الخاصة وأفكارك لتسريع وأتمتة وتطوير أعمالك.</p>
+                </div>
+
+                <!-- بطاقة 5: تطوير مواقع الويب بالتقنيات الحديثة -->
+                <div class="service-card silver-card full-width-card">
+                    <div class="service-icon">
+                        <i class="fas fa-laptop-code"></i>
+                    </div>
+                    <div class="service-content-wrapper">
+                        <h3 class="service-card-title" data-i18n="service-web-title">تصميم المواقع بأحدث الأطر والأدوات
+                        </h3>
+                        <p class="service-card-desc" data-i18n="service-web-desc">تصميم وتطوير المواقع بأحدث المعايير
+                            والتقنيات لضمان أداء فائق وتجاوب تام وتحسين الـ SEO باستخدام: React, Next.js, Django,
+                            Laravel, Node.js, Flutter Web, SQL Server, PostgreSQL, MySQL.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- قسم المهارات التقنية Skills -->
+    <section id="skills" class="section">
+        <div class="container">
+            <h2 class="section-title" data-i18n="skills-title">مهاراتي التقنية</h2>
+
+            <div class="skills-grid">
+                <!-- فئة 1: تطوير الويب -->
+                <div class="skills-category silver-card">
+                    <h3><i class="fas fa-code"></i> <span data-i18n="skills-cat-web">تطوير المواقع والويب</span></h3>
+                    <div class="skill-list" id="skills-web">
+                        <!-- تضاف المهارات عبر JavaScript -->
+                    </div>
+                </div>
+
+                <!-- فئة 2: تطبيقات الهواتف -->
+                <div class="skills-category silver-card">
+                    <h3><i class="fas fa-mobile-alt"></i> <span data-i18n="skills-cat-mobile">تطبيقات الهواتف</span>
+                    </h3>
+                    <div class="skill-list" id="skills-mobile">
+                        <!-- تضاف المهارات عبر JavaScript -->
+                    </div>
+                </div>
+
+                <!-- فئة 3: برمجيات مكتية ونظم -->
+                <div class="skills-category silver-card">
+                    <h3><i class="fas fa-desktop"></i> <span data-i18n="skills-cat-desktop">برمجة الأنظمة
+                            والمكتبي</span></h3>
+                    <div class="skill-list" id="skills-desktop">
+                        <!-- تضاف المهارات عبر JavaScript -->
+                    </div>
+                </div>
+
+                <!-- فئة 4: قواعد البيانات والأنظمة -->
+                <div class="skills-category silver-card">
+                    <h3><i class="fas fa-database"></i> <span data-i18n="skills-cat-systems">الأنظمة وقواعد
+                            البيانات</span></h3>
+                    <div class="skill-list" id="skills-systems">
+                        <!-- تضاف المهارات عبر JavaScript -->
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- قسم المشاريع Portfolio -->
+    <section id="projects" class="section">
+        <div class="container">
+            <h2 class="section-title" data-i18n="projects-title">معرض المشاريع</h2>
+
+            <!-- أزرار التصفية والفلترة -->
+            <div class="portfolio-filters">
+                <button class="filter-btn active" data-filter="all" data-i18n="filter-all">الكل</button>
+                <button class="filter-btn" data-filter="accounting" data-i18n="filter-accounting">أنظمة محاسبية</button>
+                <button class="filter-btn" data-filter="flutter" data-i18n="filter-flutter">تطبيقات Flutter</button>
+                <button class="filter-btn" data-filter="systems" data-i18n="filter-systems">برمجة نظم
+                    (C#/Java/C++)</button>
+                <button class="filter-btn" data-filter="web" data-i18n="filter-web">مواقع ويب</button>
+            </div>
+
+            <!-- شبكة المشاريع ديناميكية الرسم -->
+            <div class="portfolio-grid" id="projects-grid">
+                <!-- تضاف البطاقات عبر JavaScript -->
+            </div>
+        </div>
+    </section>
+
+    <!-- قسم اتصل بي Contact Section -->
+    <section id="contact" class="section">
+        <div class="container">
+            <h2 class="section-title" data-i18n="contact-title">تواصل معي</h2>
+
+            <div class="contact-grid">
+                <!-- معلومات التواصل السريعة -->
+                <div class="contact-info">
+                    <div class="contact-header">
+                        <h3 data-i18n="contact-subtitle">دعنا نتحدث عن مشروعك القادم!</h3>
+                        <p data-i18n="contact-desc">هل تحتاج لنظام محاسبي مخصص لشركتك؟ أو تطبيق هاتف تفاعلي؟ يسعدني جداً
+                            العمل معك ومناقشة متطلبات مشروعك بدقة.</p>
+                    </div>
+
+                    <div class="contact-methods">
+                        <!-- بريد الكتروني -->
+                        <div class="contact-method-card silver-card">
+                            <div class="method-icon">
+                                <i class="fas fa-envelope"></i>
+                            </div>
+                            <div class="method-details">
+                                <h4 data-i18n="contact-email-label">البريد الإلكتروني</h4>
+                                <p>khalidalshamere7375@gmail.com</p>
+                            </div>
+                        </div>
+
+                        <!-- هاتف / واتساب -->
+                        <div class="contact-method-card silver-card">
+                            <div class="method-icon">
+                                <i class="fab fa-whatsapp"></i>
+                            </div>
+                            <div class="method-details">
+                                <h4 data-i18n="contact-phone-label">الهاتف / الواتساب</h4>
+                                <p style="direction: ltr; display: inline-block;">+966 511 473 194</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- نموذج التواصل -->
+                <form class="contact-form silver-card" id="requirementsForm"
+                    action="https://formsubmit.co/khalidalshamere7375@gmail.com" method="POST" novalidate>
+                    <!-- حقل تنبيهات الحالة -->
+                    <div class="form-status" id="form-status"></div>
+
+                    <div class="form-group">
+                        <label for="form-name" data-i18n="contact-form-name">الاسم الكامل</label>
+                        <input type="text" id="form-name" name="name" class="form-control"
+                            data-i18n-placeholder="contact-form-name" required>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="form-email" data-i18n="contact-form-email">البريد الإلكتروني</label>
+                        <input type="email" id="form-email" name="email" class="form-control"
+                            data-i18n-placeholder="contact-form-email" required>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="form-phone" data-i18n="contact-form-phone">رقم الهاتف للتواصل</label>
+                        <input type="tel" id="form-phone" name="phone" class="form-control"
+                            data-i18n-placeholder="contact-form-phone" required>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="form-subject" data-i18n="contact-form-subject">الموضوع</label>
+                        <input type="text" id="form-subject" name="subject" class="form-control"
+                            data-i18n-placeholder="contact-form-subject" required>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="form-message" data-i18n="contact-form-msg">تفاصيل رسالتك...</label>
+                        <textarea id="form-message" name="message" class="form-control"
+                            data-i18n-placeholder="contact-form-msg" required></textarea>
+                    </div>
+
+                    <button type="submit" class="btn-primary" style="justify-content: center;">
+                        <span data-i18n="contact-form-send">إرسال الرسالة</span>
+                        <i class="fas fa-paper-plane"></i>
+                    </button>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <!-- التذييل Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="logo footer-logo"
+                    style="display: flex; align-items: center; gap: 0.8rem; justify-content: center;">
+                    <img src="assets/1.png" alt="Logo"
+                        style="height: 46px; width: auto; border-radius: 8px; border: 1px solid var(--border-color);">
+                    <span data-i18n="nav-brand">كي إن دي سوفت</span>
+                </div>
+                <p class="footer-copy" data-i18n="footer-desc">تصميم وتطوير بأعلى معايير البرمجة والجودة الجمالية
+                    الكلاسيكية.</p>
+
+                <!-- روابط اجتماعية -->
+                <div class="footer-socials">
+                    <a href="https://github.com" class="social-link" aria-label="GitHub"><i
+                            class="fab fa-github"></i></a>
+                    <a href="https://linkedin.com" class="social-link" aria-label="LinkedIn"><i
+                            class="fab fa-linkedin-in"></i></a>
+                    <a href="https://twitter.com" class="social-link" aria-label="Twitter"><i
+                            class="fab fa-twitter"></i></a>
+                    <a href="https://wa.me/966511473194" class="social-link" aria-label="WhatsApp"><i
+                            class="fab fa-whatsapp"></i></a>
+                </div>
+
+                <p class="footer-copy">&copy; 2026 KND-SOFT. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- النافذة المنبثقة لتفاصيل المشروع (Modal) -->
+    <div class="modal" id="project-modal">
+        <div class="modal-overlay" id="modal-overlay"></div>
+        <div class="modal-container">
+            <!-- زر الإغلاق -->
+            <button class="modal-close" id="modal-close" aria-label="Close modal">
+                <i class="fas fa-times"></i>
+            </button>
+
+            <!-- صورة المعاينة الكبيرة -->
+            <div class="modal-img-wrapper">
+                <img src="" alt="" id="modal-img" class="modal-img">
+            </div>
+
+            <div class="modal-content">
+                <!-- الوسوم -->
+                <div class="modal-tags" id="modal-tags">
+                    <!-- تضاف ديناميكياً -->
+                </div>
+
+                <h3 class="modal-title" id="modal-title">اسم المشروع</h3>
+                <p class="modal-desc" id="modal-desc">تفاصيل المشروع وشرح التقنيات والتحديات التي تم حلها...</p>
+
+                <!-- تفاصيل ومعلومات الميتا للمشروع -->
+                <div class="modal-meta-grid">
+                    <div class="meta-item">
+                        <h4 data-i18n="modal-client-label">العميل:</h4>
+                        <p id="modal-client">جهة تجارية أو مستقل</p>
+                    </div>
+                    <div class="meta-item">
+                        <h4 data-i18n="modal-date-label">التاريخ:</h4>
+                        <p id="modal-date">2025</p>
+                    </div>
+                </div>
+
+                <!-- أزرار الإجراءات وروابط الكود -->
+                <div class="modal-actions">
+                    <a href="#" target="_blank" class="btn-primary" id="modal-github">
+                        <i class="fab fa-github"></i>
+                        <span data-i18n="modal-btn-github">كود GitHub</span>
+                    </a>
+                    <a href="#" target="_blank" class="btn-secondary" id="modal-live">
+                        <i class="fas fa-external-link-alt"></i>
+                        <span data-i18n="modal-btn-live">معاينة حية</span>
+                    </a>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- ملف التفاعل الرئيسي -->
+    <script src="app.js"></script>
+</body>
+
+</html>
